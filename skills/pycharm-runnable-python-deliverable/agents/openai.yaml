@@ -1,0 +1,4 @@
+interface:
+  display_name: "PyCharm Python Deliverable"
+  short_description: "Deliver PyCharm-runnable Python."
+  default_prompt: "Use this skill to create and verify Windows/PyCharm-ready Python scripts or projects."

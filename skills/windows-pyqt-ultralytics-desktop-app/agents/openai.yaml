@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows YOLO PyQt App"
+  short_description: "Build PyQt YOLO desktop apps."
+  default_prompt: "Use this skill to wrap existing YOLO or Ultralytics assets in a Windows PyQt app."
